@@ -29,3 +29,11 @@ Each task should have its own subfolder. The subfolder should contain task-speci
     - Frends.SYSTEM.ACTION2.csproj
   - Frends.SYSTEM.ACTION2.Tests
     - Frends.SYSTEM.ACTION2.Tests.csproj
+
+### Repository Structure Basis
+
+We want to have atomic tasks with as little external dependencies as possible. Shared code usage is not ok in general since using the same external code in many tasks means that shared code changes need to trigger task releases, and this will be definitely very hard to track and remember. Thus we opted for separate task solutions, so that it is clear that tasks are individual and separate entities.
+
+### References in to NuGets
+
+If sone NuGet package is used in several projects then its version should be the same to avoid problems with conflicting dependency versions.
