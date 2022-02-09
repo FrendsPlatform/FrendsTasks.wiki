@@ -50,3 +50,16 @@ If some NuGet package is used in several projects then its version should be the
 - Root readme updated with link
 - Task description has link to task readme
 - Targets .NET Standard 2.0 and .NET Core 6.0
+- Make sure that project has the following properties set (for NuGet package)
+
+```
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net6.0</TargetFrameworks>
+	<Version>1.0.0</Version>
+	<Authors>HiQ Finland</Authors>
+	<Company>HiQ Finland</Company>
+	<Product>Frends</Product>
+	<Description>Task for sending emails using SMTP protocol.</Description>
+	<PackageProjectUrl>https://frends.com/</PackageProjectUrl>
+  </PropertyGroup>
+```
