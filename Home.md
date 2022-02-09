@@ -36,4 +36,16 @@ We want to have atomic tasks with as little external dependencies as possible. S
 
 ### References in to NuGets
 
-If sone NuGet package is used in several projects then its version should be the same to avoid problems with conflicting dependency versions.
+If some NuGet package is used in several projects then its version should be the same to avoid problems with conflicting dependency versions.
+
+## Task Checklist
+
+- Readme.md in task folder
+- Changelog updated according to https://keepachangelog.com/en/1.0.0/
+- Bagdes correct and have proper values
+    - Main build
+    - Nuget
+    - License
+    - Code coverage
+- Root readme updated with link
+- Task description has link to task readme
