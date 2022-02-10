@@ -56,8 +56,8 @@ If some NuGet package is used in several projects then its version should be the
   <PropertyGroup>
     <TargetFrameworks>netstandard2.0;net6.0</TargetFrameworks>
 	<Version>1.0.0</Version>
-	<Authors>HiQ Finland</Authors>
-	<Company>HiQ Finland</Company>
+	<Authors>Frends</Authors>
+	<Company>Frends</Company>
 	<Product>Frends</Product>
 	<Description>Task for sending emails using SMTP protocol.</Description>
 	<PackageProjectUrl>https://frends.com/</PackageProjectUrl>
