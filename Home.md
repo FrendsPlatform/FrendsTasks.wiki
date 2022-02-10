@@ -48,7 +48,7 @@ If some NuGet package is used in several projects then its version should be the
     - License
     - Code coverage
 - Root readme updated with link
-- Task description has link to task readme
+- Task description has link to task readme in markdown format `[Documentation](link)`
 - Targets .NET Standard 2.0 and .NET Core 6.0
 - Make sure that project has the following properties set (for NuGet package)
 
