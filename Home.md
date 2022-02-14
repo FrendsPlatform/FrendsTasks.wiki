@@ -63,3 +63,14 @@ If some NuGet package is used in several projects then its version should be the
 	<PackageProjectUrl>https://frends.com/</PackageProjectUrl>
   </PropertyGroup>
 ```
+
+# Choosing a Target .NET Version
+
+Here are the possible target framework combinations and results of empiric tests.
+
+|Target|Windows agent|Cross-Platform agent|Comment|
+|-|-|-|-|
+|.NET Standard 2.0 and .NET Core 6.0|Random tasks fail in runtime due to some problems in dependency loading|All good|-|
+|.NET Standard 2.0 and .NET Core 6.0 and .NET Framework 4.7.1|N/A|N/A|One task tested and failed to import into frends because of some dependency issues. It also feels highly redundant to target three .NET versions at the same time|
+|.NET Standard 2.0 and .NET Framework 4.7.1|All good|All good|Tasks work nicely and no major problems, but the .NET versions are somewhat old. .NET Standard was announced in August 2017 and .NET Framework was in October 2017|
+|.NET Core 6.0|Not supported|All good|Legacy/windows agent does not support this, but we get the latest .NET Core 6.0 version|
