@@ -55,7 +55,7 @@ If some NuGet package is used in several projects then its version should be the
 ```
 	<PropertyGroup>
 		<TargetFrameworks>net6.0</TargetFrameworks>
-		<Version>{{VERSION}}</Version>
+		<Version>____{{VERSION}}____</Version>
 		<Authors>Frends</Authors>
 		<Copyright>Frends</Copyright>
 		<Company>Frends</Company>
@@ -63,9 +63,9 @@ If some NuGet package is used in several projects then its version should be the
 		<PackageTags>Frends</PackageTags>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<GenerateDocumentationFile>true</GenerateDocumentationFile>
-		<Description>{{DESCRIPTION}}.</Description>
+		<Description>____{{DESCRIPTION}}____.</Description>
 		<PackageProjectUrl>https://frends.com/</PackageProjectUrl>
-		<RepositoryUrl>{{REPOSITORY_URL}}</RepositoryUrl>
+		<RepositoryUrl>____{{REPOSITORY_URL}}____</RepositoryUrl>
 	</PropertyGroup>
 ```
 
