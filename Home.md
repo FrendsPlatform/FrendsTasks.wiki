@@ -20,18 +20,18 @@ Each task should have its own subfolder. The subfolder should contain task-speci
 - Frends.SYSTEM.ACTION1
   - README.md
   - CHANGELOG.md
-  - FrendsTaskMetadata.json
   - Frends.SYSTEM.ACTION1.sln
   - Frends.SYSTEM.ACTION1
+    - FrendsTaskMetadata.json
     - Frends.SYSTEM.ACTION1.csproj
   - Frends.SYSTEM.ACTION1.Tests
     - Frends.SYSTEM.ACTION1.Tests.csproj
 - Frends.SYSTEM.ACTION2
   - README.md
   - CHANGELOG.md
-  - FrendsTaskMetadata.json
   - Frends.SYSTEM.ACTION2.sln
   - Frends.SYSTEM.ACTION2
+    - FrendsTaskMetadata.json
     - Frends.SYSTEM.ACTION2.csproj
   - Frends.SYSTEM.ACTION2.Tests
     - Frends.SYSTEM.ACTION2.Tests.csproj
@@ -46,7 +46,8 @@ If some NuGet package is used in several projects then its version should be the
 
 ## Task Checklist
 
-- `README.md`, `CHANGELOG.md`, `FrendsTaskMetadata.json` files exist in task folder
+- `README.md`, `CHANGELOG.md` files exist in task folder
+- `FrendsTaskMetadata.json` file exists in task project folder
 - `CHANGELOG.md` updated according to https://keepachangelog.com/en/1.0.0/
 - Bagdes correct and have proper values
     - Main build
