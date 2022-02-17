@@ -1,7 +1,7 @@
 | | Task | Status |
 |-|-|-|
 | 🟢 | Frends.SMTP.SendEmail | Released 2022-02-09 |
-| 🟡 | Frends.IMAP.ReadEmail | Done, but problems with .NET targeting |
+| 🟢 | Frends.IMAP.ReadEmail | Released 2022-02-17 |
 | 🟡 | Frends.ZIP.CreateArchive | Done, needs review |
 | 🟡 | Frends.ZIP.ExtractArchive | Done, needs review |
 | 🟡 | Frends.Regex.Replace | Done, but problems with .NET targeting |
