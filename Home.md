@@ -18,12 +18,18 @@ Each task should have its own subfolder. The subfolder should contain task-speci
   - ACTION2_main.yml
   - ACTION2_release.yml
 - Frends.SYSTEM.ACTION1
+  - README.md
+  - CHANGELOG.md
+  - FrendsTaskMetadata.json
   - Frends.SYSTEM.ACTION1.sln
   - Frends.SYSTEM.ACTION1
     - Frends.SYSTEM.ACTION1.csproj
   - Frends.SYSTEM.ACTION1.Tests
     - Frends.SYSTEM.ACTION1.Tests.csproj
 - Frends.SYSTEM.ACTION2
+  - README.md
+  - CHANGELOG.md
+  - FrendsTaskMetadata.json
   - Frends.SYSTEM.ACTION2.sln
   - Frends.SYSTEM.ACTION2
     - Frends.SYSTEM.ACTION2.csproj
@@ -40,16 +46,16 @@ If some NuGet package is used in several projects then its version should be the
 
 ## Task Checklist
 
-- Readme.md in task folder
-- Changelog updated according to https://keepachangelog.com/en/1.0.0/
+- `README.md`, `CHANGELOG.md`, `FrendsTaskMetadata.json` files exist in task folder
+- `CHANGELOG.md` updated according to https://keepachangelog.com/en/1.0.0/
 - Bagdes correct and have proper values
     - Main build
     - Nuget
     - License
     - Code coverage
-- Root readme updated with link
+- `README.md` in repo root has link to task `README.md`
 - Task description has link to task readme in markdown format `[Documentation](link)`
-- Targets .NET Standard 2.0 and .NET Core 6.0
+- Targets .NET Core 6.0
 - Make sure that project has the following properties set (for NuGet package)
 
 ```
