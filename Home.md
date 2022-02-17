@@ -53,15 +53,20 @@ If some NuGet package is used in several projects then its version should be the
 - Make sure that project has the following properties set (for NuGet package)
 
 ```
-  <PropertyGroup>
-    <TargetFrameworks>netstandard2.0;net6.0</TargetFrameworks>
-	<Version>1.0.0</Version>
-	<Authors>Frends</Authors>
-	<Company>Frends</Company>
-	<Product>Frends</Product>
-	<Description>Task for sending emails using SMTP protocol.</Description>
-	<PackageProjectUrl>https://frends.com/</PackageProjectUrl>
-  </PropertyGroup>
+	<PropertyGroup>
+		<TargetFrameworks>net6.0</TargetFrameworks>
+		<Version>{{VERSION}}</Version>
+		<Authors>Frends</Authors>
+		<Copyright>Frends</Copyright>
+		<Company>Frends</Company>
+		<Product>Frends</Product>
+		<PackageTags>Frends</PackageTags>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<GenerateDocumentationFile>true</GenerateDocumentationFile>
+		<Description>{{DESCRIPTION}}.</Description>
+		<PackageProjectUrl>https://frends.com/</PackageProjectUrl>
+		<RepositoryUrl>{{REPOSITORY_URL}}</RepositoryUrl>
+	</PropertyGroup>
 ```
 
 # Choosing a Target .NET Version
