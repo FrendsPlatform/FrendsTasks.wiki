@@ -56,7 +56,7 @@ If some NuGet package is used in several projects then its version should be the
     - Code coverage
 - `README.md` in repo root has link to task `README.md`
 - Task description has link to task readme in markdown format `[Documentation](link)`
-- Targets .NET Core 6.0
+- Targets .NET 6.0
 - Make sure that project has the following properties set (for NuGet package)
 
 ```
