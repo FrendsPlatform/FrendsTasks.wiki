@@ -47,6 +47,7 @@ If some NuGet package is used in several projects then its version should be the
 ## Task Checklist
 
 - `README.md`, `CHANGELOG.md` files exist in task folder
+    - Changelog file in https://keepachangelog.com/en/1.0.0/ format
 - `FrendsTaskMetadata.json` file exists in task project folder
 - `CHANGELOG.md` updated according to https://keepachangelog.com/en/1.0.0/
 - Bagdes correct and have proper values
