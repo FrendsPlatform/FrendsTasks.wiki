@@ -9,7 +9,7 @@
 | 🟡 | Frends.AzureBlobStorage.UploadBlob | Done, needs review |
 | 🟡 | Frends.AzureBlobStorage.DownloadBlob | Done, needs review |
 | 🛠️ | Frends.AzureBlobStorage.DeleteBlob | WIP |
-| 🛠️ | Frends.AMQP.Send | WIP |
+| 🟢 | Frends.AMQP.Send | Released 2022-02-21 |
 | 🛠️ | Frends.Salesforce.ExecuteQuery | In sprint, not started |
 | ⚫ | Frends.Exchange.ReadEmail | Groomed, not started |
 | 🔴 | Frends.Xml.XsltTransform | Not groomed |
