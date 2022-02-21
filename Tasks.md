@@ -4,8 +4,8 @@
 | 🟢 | Frends.IMAP.ReadEmail | Released 2022-02-17 |
 | 🟡 | Frends.ZIP.CreateArchive | Done, needs review |
 | 🟡 | Frends.ZIP.ExtractArchive | Done, needs review |
-| 🟡 | Frends.Regex.Replace | Done, but problems with .NET targeting |
-| 🟢 | Frends.Regex.IsMatch | Released 2022-02-09 |
+| 🟢 | Frends.Regex.Replace | Released 2022-02-21 |
+| 🟢 | Frends.Regex.IsMatch | Released 2022-02-21 |
 | 🟡 | Frends.AzureBlobStorage.UploadBlob | Done, needs review |
 | 🟡 | Frends.AzureBlobStorage.DownloadBlob | Done, needs review |
 | 🛠️ | Frends.AzureBlobStorage.DeleteBlob | WIP |
