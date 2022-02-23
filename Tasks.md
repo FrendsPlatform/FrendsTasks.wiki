@@ -5,8 +5,8 @@
 | 🟢 | Frends.Regex.Replace | Released 2022-02-21 |
 | 🟢 | Frends.Regex.IsMatch | Released 2022-02-21 |
 | 🟢 | Frends.AMQP.Send | Released 2022-02-21 |
-| 🟡 | Frends.ZIP.CreateArchive | Released 2022-02-23 |
-| 🟡 | Frends.ZIP.ExtractArchive | Released 2022-02-23 |
+| 🟢 | Frends.ZIP.CreateArchive | Released 2022-02-23 |
+| 🟢 | Frends.ZIP.ExtractArchive | Released 2022-02-23 |
 | 🟡 | Frends.AzureBlobStorage.UploadBlob | Done, needs review |
 | 🟡 | Frends.AzureBlobStorage.DownloadBlob | Done, needs review |
 | 🛠️ | Frends.AzureBlobStorage.DeleteBlob | WIP |
