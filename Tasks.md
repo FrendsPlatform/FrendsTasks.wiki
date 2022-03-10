@@ -15,7 +15,7 @@
 | 🔵 | Frends.PowerShell.RunScript | Done, to be released |
 | 🔵 | Frends.PowerShell.RunCommand | Done, to be released |
 | 🟡 | Frends.AzureBlobStorage.DeleteBlob | Done, in review |
-| 🟡 | Frends.PDF.Create | Done, in review |
+| 🛠️ | Frends.PDF.Create | WIP |
 | 🟡 | Frends.Salesforce.ExecuteQuery | Done, in review |
 | 🛠️ | Frends.Xml.XsltTransform | WIP, blocked, waiting for Saxon |
 | 🛠️ | Frends.Exchange.ReadEmail | WIP |
