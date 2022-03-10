@@ -12,9 +12,12 @@
 | 🔵 | Frends.Excel.ConvertToCSV | Done, to be released |
 | 🔵 | Frends.Excel.ConvertToXML | Done, to be released |
 | 🔵 | Frends.Excel.ConvertToJSON | Done, to be released |
-| 🟡 | Frends.AzureBlobStorage.DeleteBlob | Done, in review|
-| 🛠️ | Frends.Salesforce.ExecuteQuery | In sprint, not started |
-| ⚫ | Frends.Exchange.ReadEmail | Groomed, not started |
-| 🔴 | Frends.Xml.XsltTransform | Not groomed |
+| 🔵 | Frends.PowerShell.RunScript | Done, to be released |
+| 🔵 | Frends.PowerShell.RunCommand | Done, to be released |
+| 🟡 | Frends.AzureBlobStorage.DeleteBlob | Done, in review |
+| 🟡 | Frends.PDF.Create | Done, in review |
+| 🟡 | Frends.Salesforce.ExecuteQuery | Done, in review |
+| 🛠️ | Frends.Xml.XsltTransform | WIP, blocked, waiting for Saxon |
+| 🛠️ | Frends.Exchange.ReadEmail | WIP |
 
 Copypaste shortcuts: 🟢🟡🔵⚫🔴🛠️
