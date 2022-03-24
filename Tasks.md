@@ -23,7 +23,7 @@
 | 🛠️ | Frends.SFTP.ReadFile | WIP |
 | 🛠️ | Frends.SFTP.ListFiles | WIP |
 | 🛠️ | Frends.PDF.Create | WIP |
-| 🛠️ | Frends.Xml.XsltTransform | WIP, blocked, waiting for replym, last ping 24.3.2022 |
+| 🛠️ | Frends.Xml.XsltTransform | WIP, blocked, waiting for reply, last ping 24.3.2022 |
 | 🛠️ | Frends.Exchange.ReadEmail | WIP |
 
 Copypaste shortcuts: 🟢🟡🔵⚫🔴🛠️
