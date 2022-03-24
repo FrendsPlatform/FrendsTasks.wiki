@@ -48,6 +48,7 @@ If some NuGet package is used in several projects then its version should be the
 
 - `README.md`, `CHANGELOG.md` files exist in task folder
     - Changelog file in https://keepachangelog.com/en/1.0.0/ format
+    - README.md does not need to have the parameters or results - it is only for technicalities.
 - `FrendsTaskMetadata.json` file exists in task project folder
 - `CHANGELOG.md` updated according to https://keepachangelog.com/en/1.0.0/
 - Bagdes correct and have proper values
@@ -57,6 +58,8 @@ If some NuGet package is used in several projects then its version should be the
     - Code coverage
 - `README.md` in repo root has link to task `README.md`
 - Task description has link to task readme in markdown format `[Documentation](link)`
+    - Links should be as follows: https://tasks.frends.com/#MYGET_CHANNEL_NAME/FRENDS_TASK_NAME
+    - Example: https://tasks.frends.com/#frends-tasks/Frends.Excel.ConvertToCSV
 - Targets .NET 6.0
 - Make sure that project has the following properties set (for NuGet package)
 
