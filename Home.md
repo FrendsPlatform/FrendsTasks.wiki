@@ -62,7 +62,8 @@ If some NuGet package is used in several projects then its version should be the
     - Example: https://tasks.frends.com/#frends-tasks/Frends.Excel.ConvertToCSV
 - Targets .NET 6.0
 - Make sure that project has the following properties set (for NuGet package)
-- Make sure that all dependencies use permissive licenses
+- Make sure that all dependencies use permissive licenses like MIT / Apache.
+- NB! GPL / AGPL are NOT permissive!
 
 ```
 	<PropertyGroup>
