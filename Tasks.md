@@ -15,10 +15,10 @@
 | 🟡 | Frends.Excel.Parse | Done, in review |
 | 🔵 | Frends.PowerShell.RunScript | Done, to be released |
 | 🔵 | Frends.PowerShell.RunCommand | Done, to be released | 
-| 🟡 | Frends.AzureBlobStorage.DeleteBlob | Done, in review |
+| 🔵 | Frends.AzureBlobStorage.DeleteBlob | Done, to be released |
+| 🔵 | Frends.Salesforce.ExecuteQuery | Done, to be released |
 | 🟡 | Frends.FixedWidthFlatFile.Parse | Done, in review |
 | 🛠️ | Frends.PDF.Create | WIP |
-| 🟡 | Frends.Salesforce.ExecuteQuery | Done, in review |
 | 🛠️ | Frends.Xml.XsltTransform | WIP, blocked, waiting for replym, last ping 24.3.2022 |
 | 🛠️ | Frends.Exchange.ReadEmail | WIP |
 
