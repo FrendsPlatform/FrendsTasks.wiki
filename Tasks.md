@@ -17,13 +17,13 @@
 | 🔵 | Frends.PowerShell.RunCommand | Done, to be released | 
 | 🔵 | Frends.AzureBlobStorage.DeleteBlob | Done, to be released |
 | 🔵 | Frends.Salesforce.ExecuteQuery | Done, to be released |
-| 🔵 | Frends.Salesforce.CreateSObject| WIP |
+| 🛠️ | Frends.Salesforce.CreateSObject| WIP |
 | 🟡 | Frends.FixedWidthFlatFile.Parse | Done, in review |
 | 🟡 | Frends.SFTP.WriteFile | Done, in review |
 | 🛠️ | Frends.SFTP.ReadFile | WIP |
 | 🛠️ | Frends.SFTP.ListFiles | WIP |
 | 🛠️ | Frends.PDF.Create | WIP |
 | 🛠️ | Frends.Xml.XsltTransform | WIP, blocked, waiting for reply, last ping 24.3.2022 |
-| 🛠️ | Frends.Exchange.ReadEmail | WIP |
+| 🟡 | Frends.Exchange.ReadEmail | Done, in review |
 
 Copypaste shortcuts: 🟢🟡🔵⚫🔴🛠️
