@@ -29,3 +29,6 @@
 | 🟡 | Frends.Exchange.ReadEmail | Done, in review |
 
 Copypaste shortcuts: 🟢🟡🔵⚫🔴🛠️
+
+Released = 21
+Done = 2
