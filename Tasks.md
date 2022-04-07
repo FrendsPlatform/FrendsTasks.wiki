@@ -15,8 +15,8 @@
 | 🟢 | Frends.Excel.Parse | Released 2022-04-07 |
 | 🔵 | Frends.PowerShell.RunScript | Done, to be released - Need to check workflows |
 | 🔵 | Frends.PowerShell.RunCommand | Done, to be released - Need to check workflows | 
-| 🔵 | Frends.AzureBlobStorage.DeleteBlob | Done, to be released |
-| 🔵 | Frends.Salesforce.ExecuteQuery | Done, to be released |
+| 🟢 | Frends.AzureBlobStorage.DeleteBlob | Released 2022-04-07 |
+| 🟢 | Frends.Salesforce.ExecuteQuery | Released 2022-04-07 |
 | 🛠️ | Frends.Salesforce.CreateSObject| WIP |
 | 🟡 | Frends.FixedWidthFlatFile.Parse | Done, in review |
 | 🟡 | Frends.SFTP.WriteFile | Done, in review |
