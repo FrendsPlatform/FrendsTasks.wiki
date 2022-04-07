@@ -12,7 +12,7 @@
 | 🔵 | Frends.Excel.ConvertToCSV | Done, to be released |
 | 🔵 | Frends.Excel.ConvertToXML | Done, to be released |
 | 🔵 | Frends.Excel.ConvertToJSON | Done, to be released |
-| 🟡 | Frends.Excel.Parse | Done, in review |
+| 🔵 | Frends.Excel.Parse | Done, to be released |
 | 🔵 | Frends.PowerShell.RunScript | Done, to be released |
 | 🔵 | Frends.PowerShell.RunCommand | Done, to be released | 
 | 🔵 | Frends.AzureBlobStorage.DeleteBlob | Done, to be released |
