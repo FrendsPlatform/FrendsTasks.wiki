@@ -21,7 +21,9 @@
 | 🟢 | Frends.FixedWidthFlatFile.Parse | Released 2022-04-07 |
 | 🟢 | Frends.SFTP.WriteFile | Released 2022-04-07 |
 | 🟢 | Frends.SFTP.ReadFile | Released 2022-04-07 |
-| 🛠️ | Frends.SFTP.ListFiles | WIP |
+| 🟢 | Frends.JSON.EnforceTypes | Released 2022-04-07 |
+| 🟢 | Frends.JSON.Transform | Released 2022-04-07 |
+| 🟢 | Frends.SFTP.ListFiles | Released 2022-04-07 |
 | 🛠️ | Frends.PDF.Create | WIP |
 | 🛠️ | Frends.Xml.XsltTransform | WIP, blocked, new version out - need to check if it works |
 | 🟡 | Frends.Exchange.ReadEmail | Done, in review |
