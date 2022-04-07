@@ -7,12 +7,12 @@
 | 🟢 | Frends.AMQP.Send | Released 2022-02-21 |
 | 🟢 | Frends.ZIP.CreateArchive | Released 2022-02-23 |
 | 🟢 | Frends.ZIP.ExtractArchive | Released 2022-02-23 |
-| 🔵 | Frends.AzureBlobStorage.UploadBlob | Done, to be released |
-| 🔵 | Frends.AzureBlobStorage.DownloadBlob | Done, to be released |
-| 🔵 | Frends.Excel.ConvertToCSV | Done, to be released |
-| 🔵 | Frends.Excel.ConvertToXML | Done, to be released |
-| 🔵 | Frends.Excel.ConvertToJSON | Done, to be released |
-| 🔵 | Frends.Excel.Parse | Done, to be released |
+| 🟢 | Frends.AzureBlobStorage.UploadBlob | Released 2022-04-07 |
+| 🟢 | Frends.AzureBlobStorage.DownloadBlob | Released 2022-04-07 |
+| 🟢 | Frends.Excel.ConvertToCSV | Released 2022-04-07 |
+| 🟢 | Frends.Excel.ConvertToXML | Released 2022-04-07 |
+| 🟢 | Frends.Excel.ConvertToJSON | Released 2022-04-07 |
+| 🟢 | Frends.Excel.Parse | Released 2022-04-07 |
 | 🔵 | Frends.PowerShell.RunScript | Done, to be released |
 | 🔵 | Frends.PowerShell.RunCommand | Done, to be released | 
 | 🔵 | Frends.AzureBlobStorage.DeleteBlob | Done, to be released |
