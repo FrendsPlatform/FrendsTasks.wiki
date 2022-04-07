@@ -13,8 +13,8 @@
 | 🟢 | Frends.Excel.ConvertToXML | Released 2022-04-07 |
 | 🟢 | Frends.Excel.ConvertToJSON | Released 2022-04-07 |
 | 🟢 | Frends.Excel.Parse | Released 2022-04-07 |
-| 🔵 | Frends.PowerShell.RunScript | Done, to be released |
-| 🔵 | Frends.PowerShell.RunCommand | Done, to be released | 
+| 🔵 | Frends.PowerShell.RunScript | Done, to be released - Need to check workflows |
+| 🔵 | Frends.PowerShell.RunCommand | Done, to be released - Need to check workflows | 
 | 🔵 | Frends.AzureBlobStorage.DeleteBlob | Done, to be released |
 | 🔵 | Frends.Salesforce.ExecuteQuery | Done, to be released |
 | 🛠️ | Frends.Salesforce.CreateSObject| WIP |
