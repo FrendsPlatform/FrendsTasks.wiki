@@ -59,7 +59,7 @@ If some NuGet package is used in several projects then its version should be the
 - `README.md` in repo root has link to task `README.md`
 - Task description has link to task readme in markdown format `[Documentation](link)`
     - Links should be as follows: https://tasks.frends.com/#MYGET_CHANNEL_NAME/FRENDS_TASK_NAME
-    - Example: https://tasks.frends.com/tasks#frends-tasks/Frends.Excel.ConvertToCSV
+    - Example: https://tasks.frends.com/tasks/frends-tasks/Frends.Excel.ConvertToCSV
 - Targets .NET 6.0
 - Make sure that project has the following properties set (for NuGet package)
 - Make sure that all dependencies use permissive licenses like MIT / Apache.
