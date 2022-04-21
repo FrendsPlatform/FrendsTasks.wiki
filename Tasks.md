@@ -9,6 +9,8 @@
 | 🟢 | Frends.ZIP.ExtractArchive | Released 2022-02-23 |
 | 🟢 | Frends.AzureBlobStorage.UploadBlob | Released 2022-04-07 |
 | 🟢 | Frends.AzureBlobStorage.DownloadBlob | Released 2022-04-07 |
+| 🔵 | Frends.AzureBlobStorage.DownloadBlob | To be released |
+| 🔵 | Frends.AzureBlobStorage.DownloadBlob | To be released |
 | 🟢 | Frends.Excel.ConvertToCSV | Released 2022-04-07 |
 | 🟢 | Frends.Excel.ConvertToXML | Released 2022-04-07 |
 | 🟢 | Frends.Excel.ConvertToJSON | Released 2022-04-07 |
@@ -18,6 +20,7 @@
 | 🟢 | Frends.AzureBlobStorage.DeleteBlob | Released 2022-04-07 |
 | 🟢 | Frends.Salesforce.ExecuteQuery | Released 2022-04-07 |
 | 🟢 | Frends.FixedWidthFlatFile.Parse | Released 2022-04-07 |
+| 🔵 | Frends.FixedWidthFlatFile.ConvertToXML | To be released |
 | 🟢 | Frends.SFTP.WriteFile | Released 2022-04-07 |
 | 🟢 | Frends.SFTP.ReadFile | Released 2022-04-07 |
 | 🟢 | Frends.JSON.EnforceTypes | Released 2022-04-07 |
