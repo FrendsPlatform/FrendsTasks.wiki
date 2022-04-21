@@ -11,6 +11,7 @@
 | 🟢 | Frends.AzureBlobStorage.DownloadBlob | Released 2022-04-07 |
 | 🔵 | Frends.AzureBlobStorage.DownloadBlob | To be released |
 | 🔵 | Frends.AzureBlobStorage.DownloadBlob | To be released |
+| 🟡 | Frends.AzureBlobStorage.ListBlobsInContainer | In review |
 | 🟢 | Frends.Excel.ConvertToCSV | Released 2022-04-07 |
 | 🟢 | Frends.Excel.ConvertToXML | Released 2022-04-07 |
 | 🟢 | Frends.Excel.ConvertToJSON | Released 2022-04-07 |
@@ -19,6 +20,7 @@
 | 🔵 | Frends.PowerShell.RunCommand | Done, to be released - Need to check workflows | 
 | 🟢 | Frends.AzureBlobStorage.DeleteBlob | Released 2022-04-07 |
 | 🟢 | Frends.Salesforce.ExecuteQuery | Released 2022-04-07 |
+| 🛠️ | Frends.Salesforce.CreateSObject| WIP |
 | 🟢 | Frends.FixedWidthFlatFile.Parse | Released 2022-04-07 |
 | 🔵 | Frends.FixedWidthFlatFile.ConvertToXML | To be released |
 | 🟢 | Frends.SFTP.WriteFile | Released 2022-04-07 |
@@ -30,6 +32,10 @@
 | 🛠️ | Frends.PDF.Create | WIP |
 | 🛠️ | Frends.Xml.XsltTransform | WIP, blocked, new version out - need to check if it works |
 | 🟡 | Frends.Exchange.ReadEmail | Done, in review |
+| 🛠️ | Frends.Oracle.ExecuteQuery | WIP |
+| 🛠️ | Frends.Oracle.ExecuteCommand | WIP |
+| 🛠️ | Frends.PostgreSQL.ExecuteQuery | WIP |
+| 🛠️ | Frends.AmazonS3.ListObjects | WIP |
 
 Copypaste shortcuts: 🟢🟡🔵⚫🔴🛠️
 
