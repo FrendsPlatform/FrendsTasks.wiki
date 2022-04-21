@@ -38,6 +38,3 @@
 | 🛠️ | Frends.AmazonS3.ListObjects | WIP |
 
 Copypaste shortcuts: 🟢🟡🔵⚫🔴🛠️
-
-Released = 21
-Done = 2
