@@ -30,7 +30,7 @@
 | 🟢 | Frends.SFTP.ListFiles | Released 2022-04-07 |
 | 🛠️ | Frends.Salesforce.CreateSObject| WIP |
 | 🛠️ | Frends.PDF.Create | WIP |
-| 🛠️ | Frends.Xml.XsltTransform | WIP, blocked, new version out - need to check if it works |
+| 🛠️ | Frends.Xml.XsltTransform | WIP, not blocked anymore |
 | 🟡 | Frends.Exchange.ReadEmail | Done, in review |
 | 🛠️ | Frends.Oracle.ExecuteQuery | WIP |
 | 🛠️ | Frends.Oracle.ExecuteCommand | WIP |
