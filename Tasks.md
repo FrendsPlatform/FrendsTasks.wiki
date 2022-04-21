@@ -9,8 +9,8 @@
 | 🟢 | Frends.ZIP.ExtractArchive | Released 2022-02-23 |
 | 🟢 | Frends.AzureBlobStorage.UploadBlob | Released 2022-04-07 |
 | 🟢 | Frends.AzureBlobStorage.DownloadBlob | Released 2022-04-07 |
-| 🔵 | Frends.AzureBlobStorage.DownloadBlob | To be released |
-| 🔵 | Frends.AzureBlobStorage.DownloadBlob | To be released |
+| 🔵 | Frends.AzureBlobStorage.CreateContainer | To be released |
+| 🔵 | Frends.AzureBlobStorage.DeleteContainer | To be released |
 | 🟡 | Frends.AzureBlobStorage.ListBlobsInContainer | In review |
 | 🟢 | Frends.Excel.ConvertToCSV | Released 2022-04-07 |
 | 🟢 | Frends.Excel.ConvertToXML | Released 2022-04-07 |
