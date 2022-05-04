@@ -64,6 +64,8 @@ If some NuGet package is used in several projects then its version should be the
 - Make sure that project has the following properties set (for NuGet package)
 - Make sure that all dependencies use permissive licenses like MIT / Apache.
 - NB! GPL / AGPL are NOT permissive!
+- Build succeeds and **WARNINGS ARE NOT ALLOWED** to be present.
+    - Sometimes there are cases when build generated irrelevant / unuseful warnings - in these cases you are allowed to mute those warnings with #pragma. However, you should always explain the #pragma in a comment - why it is here and why it is ok to mute the warnings. Pragma blocks without explanation are not allowed.
 
 ```
 	<PropertyGroup>
