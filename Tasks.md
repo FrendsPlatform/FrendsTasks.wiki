@@ -21,6 +21,7 @@
 | 🟢 | Frends.AzureBlobStorage.DeleteBlob | Released 2022-04-07 |
 | 🟢 | Frends.Salesforce.ExecuteQuery | Released 2022-04-07 |
 | 🛠️ | Frends.Salesforce.CreateSObject| WIP |
+| 🛠️ | Frends.Salesforce.DeleteSObject| WIP |
 | 🟢 | Frends.FixedWidthFlatFile.Parse | Released 2022-04-07 |
 | 🔵 | Frends.FixedWidthFlatFile.ConvertToXML | To be released |
 | 🟢 | Frends.SFTP.WriteFile | Released 2022-04-07 |
@@ -28,13 +29,20 @@
 | 🟢 | Frends.JSON.EnforceTypes | Released 2022-04-07 |
 | 🟢 | Frends.JSON.Transform | Released 2022-04-07 |
 | 🟢 | Frends.SFTP.ListFiles | Released 2022-04-07 |
-| 🛠️ | Frends.Salesforce.CreateSObject| WIP |
-| 🛠️ | Frends.PDF.Create | WIP |
-| 🛠️ | Frends.Xml.XsltTransform | WIP, not blocked anymore |
-| 🟡 | Frends.Exchange.ReadEmail | Done, in review |
+| 🟡 | Frends.PDF.Create | WIP |
+| 🟡 | Frends.Xml.XsltTransform | Done, in review |
+| 🛠️ | Frends.Exchange.ReadEmail | WIP  |
 | 🛠️ | Frends.Oracle.ExecuteQuery | WIP |
 | 🛠️ | Frends.Oracle.ExecuteCommand | WIP |
 | 🛠️ | Frends.PostgreSQL.ExecuteQuery | WIP |
-| 🛠️ | Frends.AmazonS3.ListObjects | WIP |
+| 🔵 | Frends.AmazonS3.ListObjects | Done, to be released |
+| 🟡 | Frends.AmazonS3.UploadObject | Done, in review |
+| 🛠️ | Frends.AmazonS3.DownloadObject| WIP |
+| ⚫ | Frends.SFTP.DownloadFiles | Groomed, in sprint |
+| ⚫ | Frends.SFTP.UploadFiles | Groomed, in sprint |
+| ⚫ | Frends.FTP.DownloadFiles | Groomed, in sprint |
+| ⚫ | Frends.FTP.UploadFiles | Groomed, in sprint |
+| ⚫ | Frends.FTP.ListFiles | Groomed, in sprint |
+| ⚫ | Frends.File.LocalBackup | Groomed, in sprint |
 
 Copypaste shortcuts: 🟢🟡🔵⚫🔴🛠️
