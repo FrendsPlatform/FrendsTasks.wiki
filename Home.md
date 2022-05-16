@@ -71,7 +71,7 @@ If some NuGet package is used in several projects then its version should be the
 	<PropertyGroup>
 		<TargetFrameworks>net6.0</TargetFrameworks>
 		<Version>____{{VERSION}}____</Version>
-		<Authors>Frends</Authors>
+		<Authors>____{{AUTHOR(S)_NAME(S)}}____</Authors>
 		<Copyright>Frends</Copyright>
 		<Company>Frends</Company>
 		<Product>Frends</Product>
