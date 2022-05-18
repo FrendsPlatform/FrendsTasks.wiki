@@ -28,8 +28,9 @@
 | 🔵 | Frends.PowerShell.RunCommand | Done, to be released - Need to check workflows |
 |\3. *Salesforce*|
 | 🟢 | Frends.Salesforce.ExecuteQuery | Released 2022-04-07 |
-| 🛠️ | Frends.Salesforce.CreateSObject| WIP |
-| 🛠️ | Frends.Salesforce.DeleteSObject| WIP |
+| 🔵 | Frends.Salesforce.CreateSObject| To be released |
+| 🟡 | Frends.Salesforce.UpdateSObject| Done, in review |
+| 🔵 | Frends.Salesforce.DeleteSObject| To be released |
 |\3. *FixedWidthFlatFile*|
 | 🟢 | Frends.FixedWidthFlatFile.Parse | Released 2022-04-07 |
 | 🔵 | Frends.FixedWidthFlatFile.ConvertToXML | To be released |
