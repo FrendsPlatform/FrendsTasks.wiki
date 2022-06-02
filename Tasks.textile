@@ -67,5 +67,7 @@
 |\3. *Service Bus*|
 | 🛠️ | Frends.ServiceBus.Send | WIP |
 | 🛠️ | Frends.ServiceBus.Send | WIP |
+|\3. *MySQL*|
+| 🛠️ | Frends.MySQL.ExecuteQuery | WIP |
 
 Copypaste shortcuts: 🟢🟡🔵⚫🔴🛠️
