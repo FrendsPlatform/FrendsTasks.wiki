@@ -60,9 +60,9 @@
 | 🟡 | Frends.AmazonS3.DownloadObject| Done, in review |
 |\3. *FTP (FTPS)*|
 | ⚫ | Frends.FTP.DownloadFiles | Groomed, in sprint |
-| ⚫ | Frends.FTP.UploadFiles | Groomed, in sprint |
-| ⚫ | Frends.FTP.ListFiles | Groomed, in sprint |
+| 🟡 | Frends.FTP.UploadFiles | Done, in review |
+| 🟡 | Frends.FTP.ListFiles | Done, in review |
 |\3. *File*|
-| ⚫ | Frends.File.LocalBackup | Groomed, in sprint |
+| 🟡 | Frends.File.LocalBackup | Done, in review |
 
 Copypaste shortcuts: 🟢🟡🔵⚫🔴🛠️
