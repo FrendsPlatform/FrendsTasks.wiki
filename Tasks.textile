@@ -46,7 +46,7 @@
 |\3. *PDF*|
 | 🔵 | Frends.PDF.Create | To be released |
 |\3. *XSLT/XML*|
-| 🟡 | Frends.XSLT.Transform | Done, in review |
+| 🔵 | Frends.XSLT.Transform | To be released |
 |\3. *Exchange*|
 | 🛠️ | Frends.Exchange.ReadEmail | WIP  |
 |\3. *Oracle*|
