@@ -29,7 +29,7 @@
 |\3. *Salesforce*|
 | 🟢 | Frends.Salesforce.ExecuteQuery | Released 2022-04-07 |
 | 🔵 | Frends.Salesforce.CreateSObject| To be released |
-| 🟡 | Frends.Salesforce.UpdateSObject| Done, in review |
+| 🔵 | Frends.Salesforce.UpdateSObject| To be released |
 | 🔵 | Frends.Salesforce.DeleteSObject| To be released |
 |\3. *FixedWidthFlatFile*|
 | 🟢 | Frends.FixedWidthFlatFile.Parse | Released 2022-04-07 |
@@ -44,7 +44,7 @@
 | 🟢 | Frends.JSON.EnforceTypes | Released 2022-04-07 |
 | 🟢 | Frends.JSON.Transform | Released 2022-04-07 |
 |\3. *PDF*|
-| 🟡 | Frends.PDF.Create | WIP |
+| 🔵 | Frends.PDF.Create | To be released |
 |\3. *XSLT/XML*|
 | 🟡 | Frends.XSLT.Transform | Done, in review |
 |\3. *Exchange*|
