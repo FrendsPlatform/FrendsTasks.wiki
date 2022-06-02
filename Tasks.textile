@@ -17,7 +17,7 @@
 | 🟢 | Frends.AzureBlobStorage.DeleteBlob | Released 2022-04-07 |
 | 🔵 | Frends.AzureBlobStorage.CreateContainer | To be released |
 | 🔵 | Frends.AzureBlobStorage.DeleteContainer | To be released |
-| 🟡 | Frends.AzureBlobStorage.ListBlobsInContainer | In review |
+| 🔵 | Frends.AzureBlobStorage.ListBlobsInContainer | To be released |
 |\3. *Excel*|
 | 🟢 | Frends.Excel.ConvertToCSV | Released 2022-04-07 |
 | 🟢 | Frends.Excel.ConvertToXML | Released 2022-04-07 |
