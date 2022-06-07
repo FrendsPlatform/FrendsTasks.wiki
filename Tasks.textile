@@ -34,12 +34,6 @@
 |\3. *FixedWidthFlatFile*|
 | 🟢 | Frends.FixedWidthFlatFile.Parse | Released 2022-04-07 |
 | 🔵 | Frends.FixedWidthFlatFile.ConvertToXML | To be released |
-|\3. *SFTP*|
-| 🟢 | Frends.SFTP.WriteFile | Released 2022-04-07 |
-| 🟢 | Frends.SFTP.ReadFile | Released 2022-04-07 |
-| 🟢 | Frends.SFTP.ListFiles | Released 2022-04-07 |
-| 🛠️ | Frends.SFTP.DownloadFiles | WIP |
-| 🟡 | Frends.SFTP.UploadFiles | Done, in review |
 |\3. *JSON*|
 | 🟢 | Frends.JSON.EnforceTypes | Released 2022-04-07 |
 | 🟢 | Frends.JSON.Transform | Released 2022-04-07 |
@@ -59,9 +53,15 @@
 | 🟡 | Frends.AmazonS3.UploadObject | Done, in review |
 | 🟡 | Frends.AmazonS3.DownloadObject| Done, in review |
 |\3. *FTP (FTPS)*|
-| 🛠️ | Frends.FTP.DownloadFiles | WIP |
-| 🟡 | Frends.FTP.UploadFiles | Done, in review |
+| 🟢 | Frends.FTP.DownloadFiles | Released 2022-06-07 |
+| 🟢 | Frends.FTP.UploadFiles | Released 2022-06-07 |
 | 🟡 | Frends.FTP.ListFiles | Done, in review |
+|\3. *SFTP*|
+| 🟢 | Frends.SFTP.WriteFile | Released 2022-04-07 |
+| 🟢 | Frends.SFTP.ReadFile | Released 2022-04-07 |
+| 🟢 | Frends.SFTP.ListFiles | Released 2022-04-07 |
+| 🟢 | Frends.SFTP.DownloadFiles | Released 2022-06-07 |
+| 🟢 | Frends.SFTP.UploadFiles | Released 2022-06-07 |
 |\3. *File*|
 | 🟡 | Frends.File.LocalBackup | Done, in review |
 |\3. *Service Bus*|
