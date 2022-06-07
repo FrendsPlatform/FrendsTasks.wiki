@@ -66,6 +66,11 @@ If some NuGet package is used in several projects then its version should be the
 - NB! GPL / AGPL are NOT permissive!
 - Build succeeds and **WARNINGS ARE NOT ALLOWED** to be present.
     - Sometimes there are cases when build generated irrelevant / unuseful warnings - in these cases you are allowed to mute those warnings with #pragma. However, you should always explain the #pragma in a comment - why it is here and why it is ok to mute the warnings. Pragma blocks without explanation are not allowed.
+- Documentation related
+    - Make sure to have public task properties (task itself, its method parameters and result) documented
+    - Make sure that XML docs will be generated (setting in csproj file)
+    - Make sure that your comments always include a <summary> and an <example>! Also, do not forget about [DefaultValue]:s
+    - For extended task documentation do not use <summary> (it will upset Frends UI), but use a custom tag - <frendsdocs>. This will be put directly under summary in our documentation website. You can (and probably should) use Markdown in both summary and frendsdocs.
 
 ```
 	<PropertyGroup>
