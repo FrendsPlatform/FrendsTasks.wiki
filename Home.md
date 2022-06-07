@@ -71,6 +71,7 @@ If some NuGet package is used in several projects then its version should be the
     - Make sure that XML docs will be generated (setting in csproj file)
     - Make sure that your comments always include a <summary> and an <example>! Also, do not forget about [DefaultValue]:s
     - For extended task documentation do not use <summary> (it will upset Frends UI), but use a custom tag - <frendsdocs>. This will be put directly under summary in our documentation website. You can (and probably should) use Markdown in both summary and frendsdocs.
+- Version bumping - bump versions by 100s, i.e. we should do versions "1.0.100", "1.0.200", "1.0.300" etc, not "1.0.1", "1.0.2", "1.0.3". This allows for build flexibility and also helps us with debugging (if someone forks task and creates next version into frends).
 
 ```
 	<PropertyGroup>
