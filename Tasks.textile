@@ -40,7 +40,7 @@
 |\3. *PDF*|
 | 🔵 | Frends.PDF.Create | To be released |
 |\3. *XSLT/XML*|
-| 🔵 | Frends.XSLT.Transform | To be released |
+| 🟢 | Frends.XSLT.Transform | Released 2022-06-07 |
 |\3. *Exchange*|
 | 🛠️ | Frends.Exchange.ReadEmail | WIP  |
 |\3. *Oracle*|
