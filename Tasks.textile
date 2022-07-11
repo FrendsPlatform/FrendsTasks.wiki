@@ -20,7 +20,7 @@
 |\3. *Exchange*|
 | 🛠️ | Frends.Exchange.ReadEmail | WIP  |
 |\3. *File*|
-| 🔵 | Frends.File.LocalBackup | Released |
+| 🟢 | Frends.File.LocalBackup | Released |
 |\3. *FixedWidthFlatFile*|
 | 🟢 | Frends.FixedWidthFlatFile.Parse | Released 2022-04-07 |
 | 🔵 | Frends.FixedWidthFlatFile.ConvertToXML | To be released |
