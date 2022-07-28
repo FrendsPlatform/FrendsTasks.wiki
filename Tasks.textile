@@ -35,6 +35,9 @@
 | 🟢 | Frends.JSON.Transform | Released 2022-04-07 |
 |\3. *MySQL*|
 | 🛠️ | Frends.MySQL.ExecuteQuery | WIP |
+|\3. *OAuth*|
+| 🔵 | Frends.OAuth.ParseToken | To be released |
+| 🔵 | Frends.OAuth.CreateJWTToken | To be released |
 |\3. *Oracle*|
 | 🛠️ | Frends.Oracle.ExecuteQuery | WIP |
 | 🛠️ | Frends.Oracle.ExecuteCommand | WIP |
