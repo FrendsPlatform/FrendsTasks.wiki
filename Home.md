@@ -61,6 +61,7 @@ If some NuGet package is used in several projects then its version should be the
     - Links should be as follows: https://tasks.frends.com/tasks/MYGET_CHANNEL_NAME/FRENDS_TASK_NAME
     - Example: https://tasks.frends.com/tasks/frends-tasks/Frends.Excel.ConvertToCSV
 - Targets .NET 6.0
+- Task parameters and result do not include any 3rd party classes. E.g. you cannot use `System.Security.Claims.ClaimsPrincipal` in your result object. Instead you should create a new class which will contain all necessary information.
 - Make sure that project has the following properties set (for NuGet package)
 - Make sure that all dependencies use permissive licenses like MIT / Apache.
 - NB! GPL / AGPL are NOT permissive!
