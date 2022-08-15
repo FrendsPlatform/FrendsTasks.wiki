@@ -2,11 +2,11 @@
 
 | 🚦 | Task | Status | Released Version* |
 |\3. *Amazon S3*|
-| 🔵 | Frends.AmazonS3.ListObjects | Done, to be released |
-| 🔵 | Frends.AmazonS3.UploadObject | Done, to be released |
-| 🔵 | Frends.AmazonS3.DownloadObject| Done, to be released |
+| 🔵 | Frends.AmazonS3.ListObjects | Done, to be released | - |
+| 🔵 | Frends.AmazonS3.UploadObject | Done, to be released | - |
+| 🔵 | Frends.AmazonS3.DownloadObject| Done, to be released | - |
 |\3. *AMQP*|
-| 🟢 | Frends.AMQP.Send | Released 2022-02-21 |
+| 🟢 | Frends.AMQP.Send | Released 2022-02-21 | Not in portal? |
 |\3. *Azure Blob Storage*|
 | 🟢 | Frends.AzureBlobStorage.UploadBlob | Released 2022-04-07 | 1.0.1 |
 | 🟢 | Frends.AzureBlobStorage.DownloadBlob | Released 2022-04-07 | 1.0.1 |
@@ -24,32 +24,32 @@
 |\3. *File*|
 | 🟢 | Frends.Files.LocalBackup | Released | 2.0.0 |
 |\3. *FixedWidthFlatFile*|
-| 🟢 | Frends.FixedWidthFlatFile.Parse | Released 2022-04-07 |
-| 🔵 | Frends.FixedWidthFlatFile.ConvertToXML | To be released |
+| 🟢 | Frends.FixedWidthFlatFile.Parse | Released 2022-04-07 | Not in portal? |
+| 🔵 | Frends.FixedWidthFlatFile.ConvertToXML | To be released | - |
 |\3. *FTP (FTPS)*|
 | 🟢 | Frends.FTP.DownloadFiles | Released 2022-06-07 | 1.0.1 |
 | 🟢 | Frends.FTP.UploadFiles | Released 2022-06-07 | 1.0.0 |
 | 🔵 | Frends.FTP.ListFiles | Done, to be released | - |
 |\3. *IMAP*|
-| 🟢 | Frends.IMAP.ReadEmail | Released 2022-02-17 |
+| 🟢 | Frends.IMAP.ReadEmail | Released 2022-02-17 | Not in portal? |
 |\3. *JSON*|
 | 🟢 | Frends.JSON.EnforceTypes | Released 2022-04-07 | 1.0.0 |
 | 🟢 | Frends.JSON.Transform | Released 2022-04-07 | 1.0.0 |
 |\3. *MySQL*|
 | 🛠️ | Frends.MySQL.ExecuteQuery | WIP | - |
 |\3. *OAuth*|
-| 🔵 | Frends.OAuth.ParseToken | To be released |
-| 🔵 | Frends.OAuth.CreateJWTToken | To be released |
+| 🔵 | Frends.OAuth.ParseToken | To be released | - |
+| 🔵 | Frends.OAuth.CreateJWTToken | To be released | - |
 |\3. *Oracle*|
-| 🛠️ | Frends.Oracle.ExecuteQuery | WIP |
-| 🛠️ | Frends.Oracle.ExecuteCommand | WIP |
+| 🛠️ | Frends.Oracle.ExecuteQuery | WIP | - |
+| 🛠️ | Frends.Oracle.ExecuteCommand | WIP | - |
 |\3. *PDF*|
-| 🔵 | Frends.PDF.Create | To be released |
+| 🔵 | Frends.PDF.Create | To be released | - |
 |\3. *PowerShell*|
-| 🔵 | Frends.PowerShell.RunScript | Done, to be released - Need to check workflows |
-| 🔵 | Frends.PowerShell.RunCommand | Done, to be released - Need to check workflows |
+| 🔵 | Frends.PowerShell.RunScript | Done, to be released - Need to check workflows | - |
+| 🔵 | Frends.PowerShell.RunCommand | Done, to be released - Need to check workflows | - |
 |\3. *PostgreSQL*|
-| 🛠️ | Frends.PostgreSQL.ExecuteQuery | WIP |
+| 🛠️ | Frends.PostgreSQL.ExecuteQuery | WIP | - |
 |\3. *Regex*|
 | 🟢 | Frends.Regex.IsMatch | Released 2022-02-21 | 1.0.1 |
 | 🟢 | Frends.Regex.Replace | Released 2022-02-21 | 1.0.1 |
@@ -67,8 +67,8 @@
 | 🟢 | Frends.SFTP.DownloadFiles | Released 2022-06-07 | 2.0.1 |
 | 🟢 | Frends.SFTP.UploadFiles | Released 2022-06-07 | 1.0.2 |
 |\3. *Service Bus*|
-| 🔵 | Frends.ServiceBus.Send | Done, to be released |
-| 🔵 | Frends.ServiceBus.Read | Done, to be released |
+| 🔵 | Frends.ServiceBus.Send | Done, to be released | - |
+| 🔵 | Frends.ServiceBus.Read | Done, to be released | - |
 |\3. *XSLT/XML*|
 | 🟢 | Frends.XSLT.Transform | Released 2022-06-07 | 1.0.0 |
 |\3. *ZIP*|
