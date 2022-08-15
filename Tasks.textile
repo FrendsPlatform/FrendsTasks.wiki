@@ -42,7 +42,7 @@
 | 🔵 | Frends.OAuth.ParseToken | To be released | - |
 | 🔵 | Frends.OAuth.CreateJWTToken | To be released | - |
 |\4. *Oracle*|
-| 🛠️ | Frends.Oracle.ExecuteQuery | WIP | - |
+| 🔵 | Frends.Oracle.ExecuteQuery | To be released | - |
 | 🛠️ | Frends.Oracle.ExecuteCommand | WIP | - |
 |\4. *PDF*|
 | 🔵 | Frends.PDF.Create | To be released | - |
