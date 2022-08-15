@@ -11,6 +11,7 @@
 | 🟢 | Frends.AzureBlobStorage.UploadBlob | Released 2022-04-07 | 1.0.1 |
 | 🟢 | Frends.AzureBlobStorage.DownloadBlob | Released 2022-04-07 | 1.0.1 |
 | 🟢 | Frends.AzureBlobStorage.DeleteBlob | Released 2022-04-07 | 1.0.0 |
+| 🔵 | Frends.AzureBlobStorage.ReadBlob | To be released | - |
 | 🔵 | Frends.AzureBlobStorage.CreateContainer | To be released | - |
 | 🔵 | Frends.AzureBlobStorage.DeleteContainer | To be released | - |
 | 🔵 | Frends.AzureBlobStorage.ListBlobsInContainer | To be released | - |
