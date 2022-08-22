@@ -2,23 +2,23 @@
 
 | 🚦 | Task | Status | Released Version* |
 |\4. *Amazon S3*|
-| 🔵 | Frends.AmazonS3.ListObjects | Done, to be released | - |
-| 🔵 | Frends.AmazonS3.UploadObject | Done, to be released | - |
-| 🔵 | Frends.AmazonS3.DownloadObject| Done, to be released | - |
+| 🟢 | Frends.AmazonS3.ListObjects | Released | 1.0.0 |
+| 🟢 | Frends.AmazonS3.UploadObject | Released | 1.0.0 |
+| 🟢 | Frends.AmazonS3.DownloadObject| Released | 1.0.0 |
 |\4. *AMQP*|
 | 🟢 | Frends.AMQP.Send | Released 2022-02-21 | Not in portal? |
 |\4. *Azure Blob Storage*|
 | 🟢 | Frends.AzureBlobStorage.UploadBlob | Released 2022-04-07 | 1.0.1 |
 | 🟢 | Frends.AzureBlobStorage.DownloadBlob | Released 2022-04-07 | 1.0.1 |
 | 🟢 | Frends.AzureBlobStorage.DeleteBlob | Released 2022-04-07 | 1.0.0 |
-| 🔵 | Frends.AzureBlobStorage.ReadBlob | To be released | - |
-| 🔵 | Frends.AzureBlobStorage.CreateContainer | To be released | - |
-| 🔵 | Frends.AzureBlobStorage.DeleteContainer | To be released | - |
-| 🔵 | Frends.AzureBlobStorage.ListBlobsInContainer | To be released | - |
+| 🟢 | Frends.AzureBlobStorage.ReadBlob | Released | 1.0.0 |
+| 🟢 | Frends.AzureBlobStorage.CreateContainer | Released | 1.0.0 |
+| 🟢 | Frends.AzureBlobStorage.DeleteContainer | Released | 1.0.0 |
+| 🟢 | Frends.AzureBlobStorage.ListBlobsInContainer | Released | 1.0.0 |
 |\4. *Excel*|
-| 🟢 | Frends.Excel.ConvertToCSV | Released 2022-04-07 | Not in portal? |
+| 🟢 | Frends.Excel.ConvertToCSV | Released 2022-04-07 | 1.0.1 |
 | 🟢 | Frends.Excel.ConvertToXML | Released 2022-04-07 | Not in portal? |
-| 🟢 | Frends.Excel.ConvertToJSON | Released 2022-04-07 | Not in portal? |
+| 🟢 | Frends.Excel.ConvertToJSON | Released 2022-04-07 | 1.0.1 |
 | 🟢 | Frends.Excel.Parse | Released 2022-04-07 | Not in portal? |
 |\4. *Exchange*|
 | 🛠️ | Frends.Exchange.ReadEmail | WIP | - |
@@ -39,8 +39,8 @@
 |\4. *MySQL*|
 | 🛠️ | Frends.MySQL.ExecuteQuery | WIP | - |
 |\4. *OAuth*|
-| 🔵 | Frends.OAuth.ParseToken | To be released | - |
-| 🔵 | Frends.OAuth.CreateJWTToken | To be released | - |
+| 🟢 | Frends.OAuth.ParseToken | Released | 1.0.1 |
+| 🟢 | Frends.OAuth.CreateJWTToken | Released | 1.0.0 |
 |\4. *Oracle*|
 | 🔵 | Frends.Oracle.ExecuteQuery | To be released | - |
 | 🛠️ | Frends.Oracle.ExecuteCommand | WIP | - |
@@ -68,8 +68,8 @@
 | 🟢 | Frends.SFTP.DownloadFiles | Released 2022-06-07 | 2.0.1 |
 | 🟢 | Frends.SFTP.UploadFiles | Released 2022-06-07 | 1.0.2 |
 |\4. *Service Bus*|
-| 🔵 | Frends.ServiceBus.Send | Done, to be released | - |
-| 🔵 | Frends.ServiceBus.Read | Done, to be released | - |
+| 🔵 | Frends.ServiceBus.Send | Done, in review | - |
+| 🔵 | Frends.ServiceBus.Read | Done, in review | - |
 |\4. *XSLT/XML*|
 | 🟢 | Frends.XSLT.Transform | Released 2022-06-07 | 1.0.0 |
 |\4. *ZIP*|
