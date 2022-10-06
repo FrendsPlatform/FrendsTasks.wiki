@@ -53,6 +53,9 @@
 | 🔵 | Frends.PowerShell.RunCommand | Done, to be released - Need to check workflows | - |
 |\4. *PostgreSQL*|
 | 🛠️ | Frends.PostgreSQL.ExecuteQuery | WIP | - |
+|\4. *RabbitMQ*|
+| 🟢 | Frends.RabbitMQ.Read | Released 2022-10-06 | 1.0.0 |
+| 🟢 | Frends.RabbitMQ.Publish | Released 2022-10-06 | 1.0.0 |
 |\4. *Regex*|
 | 🟢 | Frends.Regex.IsMatch | Released 2022-02-21 | 1.0.1 |
 | 🟢 | Frends.Regex.Replace | Released 2022-02-21 | 1.0.1 |
