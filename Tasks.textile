@@ -72,6 +72,11 @@
 |\4. *Service Bus*|
 | 🔵 | Frends.ServiceBus.Send | Done, in review | - |
 | 🔵 | Frends.ServiceBus.Read | Done, in review | - |
+|\4. *Utilities*|
+| 🟢 | Frends.Utilities.AlwaysTrue | Released 2022-10-06 | 1.0.0 |
+| 🟢 | Frends.Utilities.Sleep | Released 2022-10-06 | 1.0.0 |
+| 🟢 | Frends.Utilities.Echo | Released 2022-10-06 | 1.0.0 |
+| 🟢 | Frends.Utilities.ThrowException | Released 2022-10-06 | 1.0.0 |
 |\4. *XSLT/XML*|
 | 🟢 | Frends.XSLT.Transform | Released 2022-06-07 | 1.0.0 |
 |\4. *ZIP*|
