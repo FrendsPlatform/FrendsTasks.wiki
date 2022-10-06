@@ -45,7 +45,7 @@
 | 🟢 | Frends.Oracle.ExecuteQuery | Released 2022-10-05 | 1.0.0 |
 | 🛠️ | Frends.Oracle.ExecuteCommand | WIP | - |
 |\4. *PDF*|
-| 🔵 | Frends.PDF.Create | To be released | - |
+| 🟢 | Frends.PDF.Create | Released 2022-09-14 | 1.0.0 |
 |\4. *PowerShell*|
 | 🔵 | Frends.PowerShell.RunScript | Done, to be released - Need to check workflows | - |
 | 🔵 | Frends.PowerShell.RunCommand | Done, to be released - Need to check workflows | - |
