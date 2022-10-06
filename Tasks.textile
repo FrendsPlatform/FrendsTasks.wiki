@@ -31,6 +31,8 @@
 | 🟢 | Frends.FTP.DownloadFiles | Released 2022-06-07 | 1.0.1 |
 | 🟢 | Frends.FTP.UploadFiles | Released 2022-06-07 | 1.0.0 |
 | 🔵 | Frends.FTP.ListFiles | Done, to be released | - |
+|\4. *Google PubSub*|
+| 🛠️ | Frends.GooglePubSub.Publish | WIP | - |
 |\4. *IMAP*|
 | 🟢 | Frends.IMAP.ReadEmail | Released 2022-02-17 | Not in portal? |
 |\4. *JSON*|
