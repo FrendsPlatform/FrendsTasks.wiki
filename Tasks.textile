@@ -54,7 +54,8 @@
 | 🟢 | Frends.MongoDB.Delete | Released 2022-11-16 | CHECK |
 | 🟢 | Frends.MongoDB.Query | Released 2022-11-16 | CHECK |
 |\4. *MySQL*|
-| 🛠️ | Frends.MySQL.ExecuteQuery | WIP | - |
+| 🟢 | Frends.MySQL.ExecuteQuery | Released 2022-10-27 | 1.0.0 |
+| 🟢 | Frends.MySQL.ExecuteProcedure | Released 2022-11-16 | CHECK |
 |\4. *OAuth*|
 | 🟢 | Frends.OAuth.ParseToken | Released | 1.0.1 |
 | 🟢 | Frends.OAuth.CreateJWTToken | Released | 1.0.0 |
