@@ -88,8 +88,8 @@
 | 🟢 | Frends.SFTP.DownloadFiles | Released 2022-06-07 | 2.0.1 |
 | 🟢 | Frends.SFTP.UploadFiles | Released 2022-06-07 | 1.0.2 |
 |\4. *Service Bus*|
-| 🔵 | Frends.ServiceBus.Send | Done, in review | - |
-| 🔵 | Frends.ServiceBus.Read | Done, in review | - |
+| 🟢 | Frends.ServiceBus.Send | Released 2022-11-16 | CHECK |
+| 🟢 | Frends.ServiceBus.Read | Released 2022-11-16 | CHECK |
 |\4. *Utilities*|
 | 🟢 | Frends.Utilities.AlwaysTrue | Released 2022-10-06 | 1.0.0 |
 | 🟢 | Frends.Utilities.Sleep | Released 2022-10-06 | 1.0.0 |
