@@ -39,23 +39,23 @@
 | 🟢 | Frends.JSON.EnforceTypes | Released 2022-04-07 | 1.0.0 |
 | 🟢 | Frends.JSON.Transform | Released 2022-04-07 | 1.0.0 |
 |\4. *Kafka*|
-| 🟢 | Frends.Kafka.Consume | Released 2022-11-16 | CHECK |
-| 🟢 | Frends.Kafka.Produce | Released 2022-11-16 | CHECK |
+| 🟢 | Frends.Kafka.Consume | Released 2022-11-16 | 1.0.0 |
+| 🟢 | Frends.Kafka.Produce | Released 2022-11-16 | 1.0.0 |
 |\4. *LDAP*|
-| 🟢 | Frends.LDAP.SearchObjects | Released 2022-11-16 | CHECK |
-| 🟢 | Frends.LDAP.UpdateUser | Released 2022-11-16 | CHECK |
-| 🟢 | Frends.LDAP.CreateUser | Released 2022-11-16 | CHECK |
-| 🟢 | Frends.LDAP.DeleteUser | Released 2022-11-16 | CHECK |
-| 🟢 | Frends.LDAP.AddUserToGroups | Released 2022-11-16 | CHECK |
-| 🟢 | Frends.LDAP.RemoveUserFromGroups | Released 2022-11-16 | CHECK |
+| 🟢 | Frends.LDAP.SearchObjects | Released 2022-11-16 | 1.0.0 |
+| 🟢 | Frends.LDAP.UpdateUser | Released 2022-11-16 | 1.0.0 |
+| 🟢 | Frends.LDAP.CreateUser | Released 2022-11-16 | 1.0.0 |
+| 🟢 | Frends.LDAP.DeleteUser | Released 2022-11-16 | 1.0.0 |
+| 🟢 | Frends.LDAP.AddUserToGroups | Released 2022-11-16 | 1.0.0 |
+| 🟢 | Frends.LDAP.RemoveUserFromGroups | Released 2022-11-16 | 1.0.0 |
 |\4. *MongoDB*|
-| 🟢 | Frends.MongoDB.Insert | Released 2022-11-16 | CHECK |
-| 🟢 | Frends.MongoDB.Update | Released 2022-11-16 | CHECK |
-| 🟢 | Frends.MongoDB.Delete | Released 2022-11-16 | CHECK |
-| 🟢 | Frends.MongoDB.Query | Released 2022-11-16 | CHECK |
+| 🟢 | Frends.MongoDB.Insert | Released 2022-11-16 | 1.0.0 |
+| 🟢 | Frends.MongoDB.Update | Released 2022-11-16 | 1.0.0 |
+| 🟢 | Frends.MongoDB.Delete | Released 2022-11-16 | 1.0.0 |
+| 🟢 | Frends.MongoDB.Query | Released 2022-11-16 | 1.0.0 |
 |\4. *MySQL*|
 | 🟢 | Frends.MySQL.ExecuteQuery | Released 2022-10-27 | 1.0.0 |
-| 🟢 | Frends.MySQL.ExecuteProcedure | Released 2022-11-16 | CHECK |
+| 🟢 | Frends.MySQL.ExecuteProcedure | Released 2022-11-16 | 1.0.0 |
 |\4. *OAuth*|
 | 🟢 | Frends.OAuth.ParseToken | Released | 1.0.1 |
 | 🟢 | Frends.OAuth.CreateJWTToken | Released | 1.0.0 |
@@ -89,8 +89,8 @@
 | 🟢 | Frends.SFTP.DownloadFiles | Released 2022-06-07 | 2.0.1 |
 | 🟢 | Frends.SFTP.UploadFiles | Released 2022-06-07 | 1.0.2 |
 |\4. *Service Bus*|
-| 🟢 | Frends.ServiceBus.Send | Released 2022-11-16 | CHECK |
-| 🟢 | Frends.ServiceBus.Read | Released 2022-11-16 | CHECK |
+| 🟢 | Frends.ServiceBus.Send | Released 2022-11-16 | 1.0.0 |
+| 🟢 | Frends.ServiceBus.Read | Released 2022-11-16 | 1.0.0 |
 |\4. *Utilities*|
 | 🟢 | Frends.Utilities.AlwaysTrue | Released 2022-10-06 | 1.0.0 |
 | 🟢 | Frends.Utilities.Sleep | Released 2022-10-06 | 1.0.0 |
