@@ -38,6 +38,9 @@
 |\4. *JSON*|
 | 🟢 | Frends.JSON.EnforceTypes | Released 2022-04-07 | 1.0.0 |
 | 🟢 | Frends.JSON.Transform | Released 2022-04-07 | 1.0.0 |
+|\4. *Kafka*|
+| 🟢 | Frends.Kafka.Consume | Released 2022-11-16 | CHECK |
+| 🟢 | Frends.Kafka.Produce | Released 2022-11-16 | CHECK |
 |\4. *MongoDB*|
 | 🟢 | Frends.MongoDB.Insert | Released 2022-11-16 | CHECK |
 | 🟢 | Frends.MongoDB.Update | Released 2022-11-16 | CHECK |
