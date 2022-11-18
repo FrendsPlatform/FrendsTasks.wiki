@@ -31,7 +31,7 @@
 |\4. *FTP (FTPS)*|
 | 🟢 | Frends.FTP.DownloadFiles | Released 2022-06-07 | 1.0.1 |
 | 🟢 | Frends.FTP.UploadFiles | Released 2022-06-07 | 1.0.0 |
-| 🔵 | Frends.FTP.ListFiles | Done, to be released | - |
+| 🟢 | Frends.FTP.ListFiles | Released 2022-11-18 | CHECK |
 |\4. *Google PubSub*|
 | 🟢 | Frends.GooglePubSub.Publish | Released 2022-10-18 | 1.0.1 |
 |\4. *IMAP*|
