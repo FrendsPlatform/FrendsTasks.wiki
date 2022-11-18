@@ -35,7 +35,7 @@
 |\4. *Google PubSub*|
 | 🟢 | Frends.GooglePubSub.Publish | Released 2022-10-18 | 1.0.1 |
 |\4. *IMAP*|
-| 🟢 | Frends.IMAP.ReadEmail | Released 2022-02-17 | Not in portal? |
+| 🟢 | Frends.IMAP.ReadEmail | Released 2022-02-17 | Not in portal? CHECK |
 |\4. *JSON*|
 | 🟢 | Frends.JSON.EnforceTypes | Released 2022-04-07 | 1.0.0 |
 | 🟢 | Frends.JSON.Transform | Released 2022-04-07 | 1.0.0 |
