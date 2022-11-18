@@ -61,7 +61,7 @@
 | 🟢 | Frends.OAuth.CreateJWTToken | Released | 1.0.0 |
 |\4. *Oracle*|
 | 🟢 | Frends.Oracle.ExecuteQuery | Released 2022-11-07 | 2.0.1 |
-| 🛠️ | Frends.Oracle.ExecuteCommand | WIP | - |
+| 🟢 | Frends.Oracle.ExecuteProcedure | Released 2022-11-07 | 2.0.0 |
 |\4. *PDF*|
 | 🟢 | Frends.PDF.Create | Released 2022-09-14 | 1.0.0 |
 |\4. *PowerShell*|
