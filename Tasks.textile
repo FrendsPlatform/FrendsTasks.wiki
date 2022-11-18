@@ -17,15 +17,15 @@
 | 🟢 | Frends.AzureBlobStorage.ListBlobsInContainer | Released | 1.0.0 |
 |\4. *Excel*|
 | 🟢 | Frends.Excel.ConvertToCSV | Released 2022-04-07 | 1.0.1 |
-| 🟢 | Frends.Excel.ConvertToXML | Released 2022-04-07 | Not in portal? |
+| 🟢 | Frends.Excel.ConvertToXML | Released 2022-04-07 | Not in portal? CHECK |
 | 🟢 | Frends.Excel.ConvertToJSON | Released 2022-04-07 | 1.0.1 |
-| 🟢 | Frends.Excel.Parse | Released 2022-04-07 | Not in portal? |
+| 🟢 | Frends.Excel.Parse | Released 2022-04-07 | Not in portal? CHECK |
 |\4. *Exchange*|
 | 🛠️ | Frends.Exchange.ReadEmail | WIP | - |
 |\4. *File*|
 | 🟢 | Frends.Files.LocalBackup | Released | 2.0.0 |
 |\4. *FixedWidthFlatFile*|
-| 🟢 | Frends.FixedWidthFlatFile.Parse | Released 2022-04-07 | Not in portal? |
+| 🟢 | Frends.FixedWidthFlatFile.Parse | Released 2022-04-07 | Not in portal? CHECK |
 | 🟢 | Frends.FixedWidthFlatFile.ConvertToXML | Released 2022-11-18 | CHECK |
 | 🟢 | Frends.FixedWidthFlatFile.ConvertToJSON | Released 2022-11-18 | CHECK |
 |\4. *FTP (FTPS)*|
@@ -77,7 +77,7 @@
 | 🟢 | Frends.Regex.IsMatch | Released 2022-02-21 | 1.0.1 |
 | 🟢 | Frends.Regex.Replace | Released 2022-02-21 | 1.0.1 |
 |\4. *SMTP*|
-| 🟢 | Frends.SMTP.SendEmail | Released 2022-02-09 | Not in portal? |
+| 🟢 | Frends.SMTP.SendEmail | Released 2022-02-09 | Not in portal? CHECK |
 |\4. *Salesforce*|
 | 🟢 | Frends.Salesforce.ExecuteQuery | Released 2022-04-07 | 1.0.0 |
 | 🟢 | Frends.Salesforce.CreateSObject| Released | 1.0.0 |
