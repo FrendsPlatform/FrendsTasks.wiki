@@ -26,7 +26,8 @@
 | 🟢 | Frends.Files.LocalBackup | Released | 2.0.0 |
 |\4. *FixedWidthFlatFile*|
 | 🟢 | Frends.FixedWidthFlatFile.Parse | Released 2022-04-07 | Not in portal? |
-| 🔵 | Frends.FixedWidthFlatFile.ConvertToXML | To be released | - |
+| 🟢 | Frends.FixedWidthFlatFile.ConvertToXML | Released 2022-11-18 | CHECK |
+| 🟢 | Frends.FixedWidthFlatFile.ConvertToJSON | Released 2022-11-18 | CHECK |
 |\4. *FTP (FTPS)*|
 | 🟢 | Frends.FTP.DownloadFiles | Released 2022-06-07 | 1.0.1 |
 | 🟢 | Frends.FTP.UploadFiles | Released 2022-06-07 | 1.0.0 |
