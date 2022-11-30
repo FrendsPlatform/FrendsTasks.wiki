@@ -12,7 +12,7 @@
 | 🟢 | Frends.AzureBlobStorage.DownloadBlob | Released 2022-04-07 | 1.0.1 |
 | 🟢 | Frends.AzureBlobStorage.DeleteBlob | Released 2022-04-07 | 1.0.0 |
 | 🟢 | Frends.AzureBlobStorage.ReadBlob | Released | 1.0.0 |
-| 🟢 | Frends.AzureBlobStorage.CreateContainer | Released | 1.1.0 |
+| 🟢 | Frends.AzureBlobStorage.CreateContainer | Released 2022-11-28 | 1.1.0 |
 | 🟢 | Frends.AzureBlobStorage.DeleteContainer | Released | 1.0.0 |
 | 🟢 | Frends.AzureBlobStorage.ListBlobsInContainer | Released | 1.0.0 |
 |\4. *Excel*|
@@ -72,7 +72,7 @@
 | 🟢 | Frends.PostgreSQL.ExecuteQuery | Released 2022-10-13 | 1.0.0 |
 |\4. *RabbitMQ*|
 | 🟢 | Frends.RabbitMQ.Read | Released 2022-10-06 | 1.0.0 |
-| 🟢 | Frends.RabbitMQ.Publish | Released 2022-10-06 | 1.0.0 |
+| 🟢 | Frends.RabbitMQ.Publish | Released 2022-10-12 | 1.0.1 |
 |\4. *Regex*|
 | 🟢 | Frends.Regex.IsMatch | Released 2022-02-21 | 1.0.1 |
 | 🟢 | Frends.Regex.Replace | Released 2022-02-21 | 1.0.1 |
