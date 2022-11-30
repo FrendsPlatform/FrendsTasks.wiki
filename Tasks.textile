@@ -12,7 +12,7 @@
 | 🟢 | Frends.AzureBlobStorage.DownloadBlob | Released 2022-04-07 | 1.0.1 |
 | 🟢 | Frends.AzureBlobStorage.DeleteBlob | Released 2022-04-07 | 1.0.0 |
 | 🟢 | Frends.AzureBlobStorage.ReadBlob | Released | 1.0.0 |
-| 🟢 | Frends.AzureBlobStorage.CreateContainer | Released | 1.0.0 |
+| 🟢 | Frends.AzureBlobStorage.CreateContainer | Released | 1.1.0 |
 | 🟢 | Frends.AzureBlobStorage.DeleteContainer | Released | 1.0.0 |
 | 🟢 | Frends.AzureBlobStorage.ListBlobsInContainer | Released | 1.0.0 |
 |\4. *Excel*|
