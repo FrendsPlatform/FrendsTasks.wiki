@@ -29,8 +29,8 @@
 | 🟢 | Frends.FixedWidthFlatFile.ConvertToXML | Released 2022-11-18 | 1.0.0 |
 | 🟢 | Frends.FixedWidthFlatFile.ConvertToJSON | Released 2022-11-18 | 1.0.0 |
 |\4. *FTP (FTPS)*|
-| 🟢 | Frends.FTP.DownloadFiles | Released 2022-06-07 | 1.0.1 |
-| 🟢 | Frends.FTP.UploadFiles | Released 2022-06-07 | 1.0.0 |
+| 🟢 | Frends.FTP.DownloadFiles | Released 2022-11-30 | 1.0.3 |
+| 🟢 | Frends.FTP.UploadFiles | Released 2022-11-30 | 1.0.1 |
 | 🟢 | Frends.FTP.ListFiles | Released 2022-11-18 | CHECK |
 |\4. *Google PubSub*|
 | 🟢 | Frends.GooglePubSub.Publish | Released 2022-10-18 | 1.0.1 |
