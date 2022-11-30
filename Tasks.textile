@@ -23,7 +23,7 @@
 |\4. *Exchange*|
 | 🛠️ | Frends.Exchange.ReadEmail | WIP | - |
 |\4. *File*|
-| 🟢 | Frends.Files.LocalBackup | Released | 2.0.2 |
+| 🟢 | Frends.Files.LocalBackup | Released 2022-11-30 | 2.0.3 |
 |\4. *FixedWidthFlatFile*|
 | 🟢 | Frends.FixedWidthFlatFile.Parse | Released 2022-04-07 | Not in portal? CHECK |
 | 🟢 | Frends.FixedWidthFlatFile.ConvertToXML | Released 2022-11-18 | 1.0.0 |
