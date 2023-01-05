@@ -1,3 +1,32 @@
 The previous list of task here is now obsolete and thus removed. Here is some ways to get the same information:
-- If you are looking for a list of ready tasks then head over to tasks.frends.com
-- For a list of WIP and upcoming tasks for near future development visit the GitHub project
+
+* If you are looking for a list of ready tasks then head over to tasks.frends.com
+* For a list of WIP and upcoming tasks for near future development visit the GitHub project
+* For a roadmap of tasks look below
+
+# Roadmap Draft
+
+Here is a rough roadmap for upcoming task development. Those will be prioritized in the usual sprint planning fashion.
+
+* *Upgrading existing official tasks to .NET 6*
+** Web (Web Request, Rest Request, Bytes)
+** MS Sql (Query, Procedure)
+** XPath (Query)
+** XML Validation
+** ODBC
+* *New tasks*
+** _ERPs_: SAP ECC, SAP HANA, IFS, Dynamics
+** _Misc_: OFTP2, MS Graph API, AS2, Web scraper
+** _DBs_: Cassandra (wip), MongoDB (done)
+** _Queues_: IBM MQ, Azure EventHub
+** _Cloud_: Azure services, AWS SQS and EventBridge, GCP DataLake
+** _Edi_: Edifact (WIP), X12 (WIP), HL7
+* *Task Portal (tasks.frends.com) and Misc*
+** Add more metadata (supported .NET version / supported Frends version)
+** Add community feed (challenging due to differences in policies)
+** Better visibility of task problems when generating help docs
+** Visual improvements
+** Better analytics
+** Unit test coverage enforcement
+** Internal comms (monthly tech hour participation, QA)
+
