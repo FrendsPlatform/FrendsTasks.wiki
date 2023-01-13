@@ -50,7 +50,6 @@ If some NuGet package is used in several projects then its version should be the
     - Changelog file in https://keepachangelog.com/en/1.0.0/ format
     - README.md does not need to have the parameters or results - it is only for technicalities.
 - `FrendsTaskMetadata.json` file exists in task project folder
-- `CHANGELOG.md` updated according to https://keepachangelog.com/en/1.0.0/
 - Bagdes correct and have proper values
     - Main build
     - Nuget
@@ -70,8 +69,8 @@ If some NuGet package is used in several projects then its version should be the
 - Documentation related
     - Make sure to have public task properties (task itself, its method parameters and result) documented
     - Make sure that XML docs will be generated (setting in csproj file)
-    - Make sure that your comments always include a <summary> and an <example>! Also, do not forget about [DefaultValue]:s
-    - For extended task documentation do not use <summary> (it will upset Frends UI), but use a custom tag - <frendsdocs>. This will be put directly under summary in our documentation website. You can (and probably should) use Markdown in both summary and frendsdocs.
+    - Make sure that your comments always include a &lt;summary&gt; and an &lt;example&gt;! Also, do not forget about [DefaultValue]:s
+    - For extended task documentation do not use &lt;summary&gt; (it will upset Frends UI), but use a custom tag - <frendsdocs>. This will be put directly under summary in our documentation website. You can (and probably should) use Markdown in both summary and frendsdocs.
 
 ```
 	<PropertyGroup>
