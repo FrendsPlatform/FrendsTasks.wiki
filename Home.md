@@ -71,6 +71,10 @@ If some NuGet package is used in several projects then its version should be the
     - Make sure that XML docs will be generated (setting in csproj file)
     - Make sure that your comments always include a &lt;summary&gt; and an &lt;example&gt;! Also, do not forget about [DefaultValue]:s
     - For extended task documentation do not use &lt;summary&gt; (it will upset Frends UI), but use a custom tag - <frendsdocs>. This will be put directly under summary in our documentation website. You can (and probably should) use Markdown in both summary and frendsdocs.
+    - For showing a data structure e.g. in task `<result>` documentation use the following format:
+        - `Object { bool Success, string Error }`
+        - `Object { bool Success, Object[] Messages { string MessageId, string MessageText } }`
+        - If the object is big - use newlines to make things readable.
 
 ```
 	<PropertyGroup>
