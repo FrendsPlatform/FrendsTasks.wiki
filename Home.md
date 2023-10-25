@@ -93,6 +93,9 @@ If some NuGet package is used in several projects then its version should be the
 	</PropertyGroup>
 ```
 
+## Database Tasks
+- The resulting data table should always be created via .NET native `DataTable` class and then converted to JToken `JToken.FromObject(myDataTable)`. This will make sure that data from DB tasks is always in the same shape and form.
+
 # Choosing a Target .NET Version
 
 Here are the possible target framework combinations and results of empiric tests.
