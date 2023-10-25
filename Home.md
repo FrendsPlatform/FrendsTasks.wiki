@@ -100,9 +100,4 @@ If some NuGet package is used in several projects then its version should be the
 
 Here are the possible target framework combinations and results of empiric tests.
 
-|Target|Windows agent|Cross-Platform agent|Comment|
-|-|-|-|-|
-|.NET Standard 2.0 and .NET 6.0|Random tasks fail in runtime due to some problems in dependency loading|All good| 🔴🔴🔴 DO NOT USE THIS COMBINATION 🔴🔴🔴 |
-|.NET Standard 2.0 and .NET 6.0 and .NET Framework 4.7.1|N/A|N/A| 🔴 DO NOT USE THIS COMBINATION 🔴 One task tested and failed to import into frends because of some dependency issues. It also feels highly redundant to target three .NET versions at the same time. If you need this - test it out first and make sure it is the thing that you actually need |
-|.NET Standard 2.0 and .NET Framework 4.7.1|All good|All good|Tasks work nicely and no major problems, but the .NET versions are somewhat old. .NET Standard was announced in August 2017 and .NET Framework was in October 2017|
-|.NET 6.0|Not supported|All good|Legacy/windows agent does not support this, but we get the latest .NET Core 6.0 version|
+Always target .NET 6 in new tasks, unless we have specifically discussed a need for .NET Standard 2.0 compatibility.
