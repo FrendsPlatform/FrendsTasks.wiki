@@ -96,6 +96,29 @@ If some NuGet package is used in several projects then its version should be the
 ## Database Tasks
 - The resulting data table should always be created via .NET native `DataTable` class and then converted to JToken `JToken.FromObject(myDataTable)`. This will make sure that data from DB tasks is always in the same shape and form.
 
+## Task resource cleanup
+
+Cleanup should be done either in the task code itself, if possible. Or if it not possible here is a snippet. This could also be for cleaning up resources that need to live through process execution (e.g. DB connection pools).
+
+```
+   static ClassName()
+        {
+            var currentAssembly = Assembly.GetExecutingAssembly();
+            var currentContext = AssemblyLoadContext.GetLoadContext(currentAssembly);
+
+            if (currentContext != null)
+            {
+           
+                currentContext.Unloading += OnPluginUnloadingRequested;
+            }
+        }
+   private static void OnPluginUnloadingRequested(AssemblyLoadContext obj)
+        {
+            // Get rid off whatever you need to get rid off
+            obj.Unloading -= OnPluginUnloadingRequested;
+        }
+```
+
 # Choosing a Target .NET Version
 
 Here are the possible target framework combinations and results of empiric tests.
